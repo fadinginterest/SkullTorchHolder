@@ -1,0 +1,35 @@
+[
+	{
+		"ingredientPattern": "BBB,_H_,BBB",
+		"width": 3,
+		"height": 3,
+		"ingredients": {
+			"B": { "type": "item", "code": "game:bone", "quantity": 1 },
+			"H": { "type": "block", "code": "game:torchholder-brass-*" }
+		},
+		"output": { "type": "block", "code": "skulltorchholder:skullcandleholder-empty-none-north" }
+	},
+	{
+		"ingredientPattern": "BBB,GHG,BBB",
+		"width": 3,
+		"height": 3,
+		"ingredients": {
+			"B": {
+				"type": "item",
+				"code": "game:bone",
+				"quantity": 1
+			},
+			"H": {
+				"type": "block",
+				"code": "game:torchholder-brass-*"
+			},
+			"G": {
+				"type": "block",
+				"code": "game:glass-*",
+				"name": "color",
+				"allowedVariants": [ "green", "blue", "violet", "red", "yellow", "brown", "vintage", "smoky", "pink", "plain", "quartz" ]
+			}
+		},
+		"output": { "type": "block", "code": "skulltorchholder:skullcandleholder-empty-{color}-north" }
+	}
+]

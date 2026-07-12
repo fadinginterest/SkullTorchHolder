@@ -1,0 +1,11 @@
+{
+	"type": "code",
+	"modid": "skulltorchholder",
+	"name": "Skull Torch Holder",
+	"description": "A bone skull wall mount with glowing eyes that holds a torch or candle. Candle variant supports floor placement, corner adjustment, and colored glass eyes.",
+	"authors": ["Dweomer"],
+	"version": "1.1.2",
+	"dependencies": {
+		"game": "1.22.0"
+	}
+}

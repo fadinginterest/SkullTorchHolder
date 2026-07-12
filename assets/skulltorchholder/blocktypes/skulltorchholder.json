@@ -1,0 +1,91 @@
+{
+	code: "skulltorchholder",
+	class: "BlockTorchHolder",
+	entityClass: "TorchHolder",
+	behaviors: [
+		{ name: "HorizontalAttachable", properties: {
+			handleDrops: false,
+				attachmentAreas: {
+					"north": { x1: 7, y1: 0, z1: 15, x2: 8, y2: 6, z2: 15, rotateY: 180 },
+					"east": { x1: 7, y1: 0, z1: 15, x2: 8, y2: 6, z2: 15, rotateY: 270 },
+					"south": { x1: 7, y1: 0, z1: 15, x2: 8, y2: 6, z2: 15, rotateY: 0 },
+					"west": { x1: 7, y1: 0, z1: 15, x2: 8, y2: 6, z2: 15, rotateY: 90 }
+				}
+			}
+		},
+		{ name: "Lockable" }
+	],
+	variantgroups: [
+		{ code: "state", states: ["empty", "filled"] },
+		{ loadFromProperties: "abstract/horizontalorientation" }
+	],
+	shapebytype: {
+		"*-north": { base: "skulltorchholder:block/bone/skulltorchholder/{state}", rotateY: 0 },
+		"*-east":  { base: "skulltorchholder:block/bone/skulltorchholder/{state}", rotateY: 270 },
+		"*-south": { base: "skulltorchholder:block/bone/skulltorchholder/{state}", rotateY: 180 },
+		"*-west":  { base: "skulltorchholder:block/bone/skulltorchholder/{state}", rotateY: 90 }
+	},
+	textures: {
+		"material": { "base": "game:block/metal/torchholder/brass" },
+		"skull":      { base: "game:block/creature/bone/bone1" },
+		"charcoal":      { base: "game:block/coal/charcoal" },
+		"null":          { base: "game:block/coal/charcoal" },
+		"flammable-lit": { base: "game:block/fire" }
+	},
+	attributes: {
+		reinforcable: true
+	},
+	doNotRenderAtLod2: true,
+	sidesolid: {
+		all: false
+	},
+	sideopaque: {
+		all: false
+	},
+	creativeinventory: { "general": ["*-empty-north"], "decorative": ["*-empty-north"] },
+	replaceable: 5001,
+	resistance: 0.5,
+	maxStackSize: 8,
+	lightAbsorption: 0,
+	lightHsvByType: { "*-filled-*": [7, 9, 14] },
+	dropsByType: {
+		"*-empty-*":  [{ code: "skulltorchholder-empty-north" }],
+		"*-filled-*": [
+			{ code: "skulltorchholder-empty-north" },
+			{
+				"type": "block",
+				"code": "game:torch-basic-lit-up"
+			}
+		]
+	},
+	collisionbox: null,
+	selectionbox: {
+		x1: 0.3125, y1: 0.125, z1: 0.625,
+		x2: 0.6875, y2: 0.8125, z2: 1,
+		rotateYByType: {
+			"*-east":  90,
+			"*-south": 0,
+			"*-west":  270,
+			"*-north": 180
+		}
+	},
+	blockmaterial: "stone",
+	guiTransform: {
+		rotation: { x: -23, y: 137, z: 0 },
+		origin: { x: 0.5, y: 0.4, z: 0.18 },
+		scale: 2.5
+	},
+	groundTransform: {
+		rotation: { x: 0, y: 0, z: 90 },
+		origin: { x: 0.39, y: 0.6, z: 0.1 },
+		scale: 4.5
+	},
+	tpHandTransform: {
+		translation: { x: -4.2, y: -1.8, z: 2.3 },
+		rotation: { x: 85, y: 130, z: 69 },
+		origin: { x: 2.8, y: 1.3, z: 0.1 },
+		scale: 0.66
+	},
+	rainPermeable: true,
+	materialDensity: 600
+}

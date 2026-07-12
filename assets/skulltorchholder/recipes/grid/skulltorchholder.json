@@ -1,0 +1,21 @@
+{
+  "ingredientPattern": "_B_,_S_,___",
+  "ingredients": {
+    "S": {
+      "type": "block",
+      "code": "game:torchholder-brass-*"
+    },
+    "B": {
+      "type": "item",
+      "code": "game:bone",
+      "quantity": 4
+    }
+  },
+  "width": 3,
+  "height": 3,
+  "output": {
+    "type": "block",
+    "code": "skulltorchholder:skulltorchholder-empty-north",
+    "quantity": 1
+  }
+}

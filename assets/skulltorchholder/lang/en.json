@@ -1,0 +1,43 @@
+{
+	"block-skulltorchholder-empty-*": "Skull Torch Holder",
+	"block-skulltorchholder-filled-*": "Skull Torch Holder (Lit)",
+
+	"block-skullcandleholder-empty-none-*": "Skull Candle Holder",
+	"block-skullcandleholder-filled-none-*": "Skull Candle Holder (Lit)",
+
+	"block-skullcandleholder-empty-green-*": "Green-Eyed Skull Candle Holder",
+	"block-skullcandleholder-filled-green-*": "Green-Eyed Skull Candle Holder (Lit)",
+
+	"block-skullcandleholder-empty-blue-*": "Blue-Eyed Skull Candle Holder",
+	"block-skullcandleholder-filled-blue-*": "Blue-Eyed Skull Candle Holder (Lit)",
+
+	"block-skullcandleholder-empty-violet-*": "Violet-Eyed Skull Candle Holder",
+	"block-skullcandleholder-filled-violet-*": "Violet-Eyed Skull Candle Holder (Lit)",
+
+	"block-skullcandleholder-empty-red-*": "Red-Eyed Skull Candle Holder",
+	"block-skullcandleholder-filled-red-*": "Red-Eyed Skull Candle Holder (Lit)",
+
+	"block-skullcandleholder-empty-yellow-*": "Yellow-Eyed Skull Candle Holder",
+	"block-skullcandleholder-filled-yellow-*": "Yellow-Eyed Skull Candle Holder (Lit)",
+
+	"block-skullcandleholder-empty-brown-*": "Brown-Eyed Skull Candle Holder",
+	"block-skullcandleholder-filled-brown-*": "Brown-Eyed Skull Candle Holder (Lit)",
+
+	"block-skullcandleholder-empty-vintage-*": "Antique Skull Candle Holder",
+	"block-skullcandleholder-filled-vintage-*": "Antique Skull Candle Holder (Lit)",
+
+	"block-skullcandleholder-empty-smoky-*": "Smoky Skull Candle Holder",
+	"block-skullcandleholder-filled-smoky-*": "Smoky Skull Candle Holder (Lit)",
+
+	"block-skullcandleholder-empty-pink-*": "Pink-Eyed Skull Candle Holder",
+	"block-skullcandleholder-filled-pink-*": "Pink-Eyed Skull Candle Holder (Lit)",
+
+	"block-skullcandleholder-empty-plain-*": "Glass-Eyed Skull Candle Holder",
+	"block-skullcandleholder-filled-plain-*": "Glass-Eyed Skull Candle Holder (Lit)",
+	"block-skullcandleholder-empty-quartz-*": "Crystal-Eyed Skull Candle Holder",
+	"block-skullcandleholder-filled-quartz-*": "Crystal-Eyed Skull Candle Holder (Lit)",
+
+	"blockhelp-skullcandleholder-addcandle": "Place candle",
+	"blockhelp-skullcandleholder-removecandle": "Remove candle"
+
+}

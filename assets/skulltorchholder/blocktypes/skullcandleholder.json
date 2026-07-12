@@ -1,0 +1,288 @@
+{
+	"code": "skullcandleholder",
+	"class": "BlockSkullCandleHolder",
+
+	"variantgroups": [
+		{
+			"code": "state",
+			"states": [ "empty", "filled" ]
+		},
+		{
+			"code": "eyecolor",
+			"states": [ "none", "green", "blue", "violet", "red", "yellow", "brown", "vintage", "smoky", "pink", "plain", "quartz" ]
+		},
+		{
+			"code": "orientation",
+			"states": [ "north", "east", "south", "west", "floor-sw", "floor-nw", "floor-ne", "floor-se" ]
+		}
+	],
+
+	"behaviors": [
+		{
+			"name": "HorizontalAttachable",
+			"properties": {
+				"handleDrops": false,
+				"attachmentAreas": {
+					"north": {
+						"x1": 7,
+						"y1": 0,
+						"z1": 15,
+						"x2": 8,
+						"y2": 6,
+						"z2": 15,
+						"rotateY": 180
+					},
+					"east": {
+						"x1": 7,
+						"y1": 0,
+						"z1": 15,
+						"x2": 8,
+						"y2": 6,
+						"z2": 15,
+						"rotateY": 270
+					},
+					"south": {
+						"x1": 7,
+						"y1": 0,
+						"z1": 15,
+						"x2": 8,
+						"y2": 6,
+						"z2": 15,
+						"rotateY": 0
+					},
+					"west": {
+						"x1": 7,
+						"y1": 0,
+						"z1": 15,
+						"x2": 8,
+						"y2": 6,
+						"z2": 15,
+						"rotateY": 90
+					}
+				}
+			}
+		},
+		{ "name": "Lockable" }
+	],
+
+	"shapeByType": {
+		"*-floor-sw": {
+			"base": "skulltorchholder:block/bone/skullcandleholder/{state}-floor",
+			"rotateY": 0
+		},
+		"*-floor-nw": {
+			"base": "skulltorchholder:block/bone/skullcandleholder/{state}-floor",
+			"rotateY": 270
+		},
+		"*-floor-ne": {
+			"base": "skulltorchholder:block/bone/skullcandleholder/{state}-floor",
+			"rotateY": 180
+		},
+		"*-floor-se": {
+			"base": "skulltorchholder:block/bone/skullcandleholder/{state}-floor",
+			"rotateY": 90
+		},
+		"*-north": {
+			"base": "skulltorchholder:block/bone/skullcandleholder/{state}",
+			"rotateY": 0
+		},
+		"*-east": {
+			"base": "skulltorchholder:block/bone/skullcandleholder/{state}",
+			"rotateY": 270
+		},
+		"*-south": {
+			"base": "skulltorchholder:block/bone/skullcandleholder/{state}",
+			"rotateY": 180
+		},
+		"*-west": {
+			"base": "skulltorchholder:block/bone/skullcandleholder/{state}",
+			"rotateY": 90
+		}
+	},
+
+	"textures": {
+		"material": { "base": "game:block/metal/torchholder/brass" },
+		"skull": { "base": "game:block/creature/bone/bone1" },
+		"charcoal": { "base": "game:block/coal/charcoal" },
+		"eye": { "base": "game:block/coal/charcoal" }
+	},
+
+	"texturesByType": {
+		"*-empty-*": { "eye": { "base": "game:block/coal/charcoal" } },
+		"*-filled-none-*": { "eye": { "base": "game:block/fire" } },
+		"*-filled-green-*": { "eye": { "base": "game:block/glass/green" } },
+		"*-filled-blue-*": { "eye": { "base": "game:block/glass/blue" } },
+		"*-filled-violet-*": { "eye": { "base": "game:block/glass/violet" } },
+		"*-filled-red-*": { "eye": { "base": "game:block/glass/red" } },
+		"*-filled-yellow-*": { "eye": { "base": "game:block/glass/yellow" } },
+		"*-filled-brown-*": { "eye": { "base": "game:block/glass/brown" } },
+		"*-filled-vintage-*": { "eye": { "base": "game:block/glass/vintage" } },
+		"*-filled-smoky-*": { "eye": { "base": "game:block/glass/smoky" } },
+		"*-filled-pink-*": { "eye": { "base": "game:block/glass/pink" } },
+		"*-filled-plain-*": { "eye": { "base": "game:block/glass/plain" } },
+		"*-filled-quartz-*": { "eye": { "base": "game:block/glass/quartz" } }
+	},
+
+	"lightHsvByType": {
+		"*-filled-*": [ 7, 9, 14 ]
+	},
+
+
+	"dropsByType": {
+		"*-empty-*": [
+			{
+				"type": "block",
+				"code": "skulltorchholder:skullcandleholder-empty-{eyecolor}-north"
+			}
+		],
+		"*-filled-*": [
+			{
+				"type": "block",
+				"code": "skulltorchholder:skullcandleholder-empty-{eyecolor}-north"
+			},
+			{
+				"type": "item",
+				"code": "game:candle",
+				"quantity": { "avg": 1 }
+			}
+		]
+	},
+
+	"selectionBoxByType": {
+		"*-north": {
+			"x1": 0.3125,
+			"y1": 0.125,
+			"z1": 0.375,
+			"x2": 0.6875,
+			"y2": 0.8125,
+			"z2": 0.625,
+			"rotateY": 180
+		},
+		"*-east": {
+			"x1": 0.3125,
+			"y1": 0.125,
+			"z1": 0.375,
+			"x2": 0.6875,
+			"y2": 0.8125,
+			"z2": 0.625,
+			"rotateY": 270
+		},
+		"*-south": {
+			"x1": 0.3125,
+			"y1": 0.125,
+			"z1": 0.375,
+			"x2": 0.6875,
+			"y2": 0.8125,
+			"z2": 0.625,
+			"rotateY": 0
+		},
+		"*-west": {
+			"x1": 0.3125,
+			"y1": 0.125,
+			"z1": 0.375,
+			"x2": 0.6875,
+			"y2": 0.8125,
+			"z2": 0.625,
+			"rotateY": 90
+		},
+		"*-floor-sw": {
+			"x1": 0.0,
+			"y1": 0.0,
+			"z1": 0.0,
+			"x2": 0.5,
+			"y2": 0.6,
+			"z2": 0.5
+		},
+		"*-floor-nw": {
+			"x1": 0.5,
+			"y1": 0.0,
+			"z1": 0.0,
+			"x2": 1.0,
+			"y2": 0.6,
+			"z2": 0.5
+		},
+		"*-floor-ne": {
+			"x1": 0.5,
+			"y1": 0.0,
+			"z1": 0.5,
+			"x2": 1.0,
+			"y2": 0.6,
+			"z2": 1.0
+		},
+		"*-floor-se": {
+			"x1": 0.0,
+			"y1": 0.0,
+			"z1": 0.5,
+			"x2": 0.5,
+			"y2": 0.6,
+			"z2": 1.0
+		}
+	},
+
+	"collisionbox": null,
+
+	"creativeinventory": {
+		"general": [ "*-empty-*-north" ],
+		"decorative": [ "*-empty-*-north" ]
+	},
+
+	"attributes": {
+		"reinforcable": true
+	},
+
+	"doNotRenderAtLod2": true,
+	"sidesolid": { "all": false },
+	"sideopaque": { "all": false },
+	"replaceable": 5001,
+	"resistance": 0.5,
+	"maxStackSize": 8,
+	"lightAbsorption": 0,
+	"blockmaterial": "stone",
+	"rainPermeable": true,
+	"materialDensity": 600,
+
+	"guiTransform": {
+		"rotation": {
+			"x": -23,
+			"y": 137,
+			"z": 0
+		},
+		"origin": {
+			"x": 0.5,
+			"y": 0.4,
+			"z": 0.18
+		},
+		"scale": 2.5
+	},
+	"groundTransform": {
+		"rotation": {
+			"x": 0,
+			"y": 0,
+			"z": 90
+		},
+		"origin": {
+			"x": 0.39,
+			"y": 0.6,
+			"z": 0.1
+		},
+		"scale": 4.5
+	},
+	"tpHandTransform": {
+		"translation": {
+			"x": -4.2,
+			"y": -1.8,
+			"z": 2.3
+		},
+		"rotation": {
+			"x": 85,
+			"y": 130,
+			"z": 69
+		},
+		"origin": {
+			"x": 2.8,
+			"y": 1.3,
+			"z": 0.1
+		},
+		"scale": 0.66
+	}
+}

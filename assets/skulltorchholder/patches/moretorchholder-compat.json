@@ -1,0 +1,23 @@
+[
+    {
+        "op": "replace",
+        "path": "/0/ingredients/H/code",
+        "value": "game:torchholder-*",
+        "dependsOn": [{ "modid": "moretorchholders" }],
+        "file": "skulltorchholder:recipes/grid/skullcandleholder.json"
+    },
+    {
+        "op": "replace",
+        "path": "/1/ingredients/H/code",
+        "value": "game:torchholder-*",
+        "dependsOn": [{ "modid": "moretorchholders" }],
+        "file": "skulltorchholder:recipes/grid/skullcandleholder.json"
+    },
+    {
+        "op": "replace",
+        "path": "/ingredients/S/code",
+        "value": "game:torchholder-*",
+        "dependsOn": [{ "modid": "moretorchholders" }],
+        "file": "skulltorchholder:recipes/grid/skulltorchholder.json"
+    }
+]
